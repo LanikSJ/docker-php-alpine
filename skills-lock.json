@@ -1,7 +1,7 @@
 {
   "skills": {
     "address-sanitizer": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "73407f088a6ac917a512d79af683fb6035fa3020f8b521f635f229fae4023821",
       "ref": "main",
       "skillPath": "plugins/testing-handbook-skills/skills/address-sanitizer/SKILL.md",
@@ -9,7 +9,7 @@
       "sourceType": "github"
     },
     "adjudicate-regression": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "32a107b0a96f25cb45b0c3dc36dcf81a248a751c5aef260d11f4eaac4b269636",
       "ref": "main",
       "skillPath": "plugins/regression-hunt/skills/adjudicate-regression/SKILL.md",
@@ -17,7 +17,7 @@
       "sourceType": "github"
     },
     "aflpp": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "5d0cbc14b0d48d65dc2bee191f0151cb8ada0fbbc2f99879a25bbcd47ba672a0",
       "ref": "main",
       "skillPath": "plugins/testing-handbook-skills/skills/aflpp/SKILL.md",
@@ -25,7 +25,7 @@
       "sourceType": "github"
     },
     "agentic-actions-auditor": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "cc7b3d1a75443e02b5fbd5955adf64da393b4ed202ef7be152ac14a506b6ec95",
       "ref": "main",
       "skillPath": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md",
@@ -33,7 +33,7 @@
       "sourceType": "github"
     },
     "algorand-vulnerability-scanner": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "688598e063e64063f57e40678bc4d5b5b2345c65290a7e75c214ded967ed3395",
       "ref": "main",
       "skillPath": "plugins/building-secure-contracts/skills/algorand-vulnerability-scanner/SKILL.md",
@@ -41,7 +41,7 @@
       "sourceType": "github"
     },
     "atheris": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "934e2a11d624855ff8a196ae1313b4fa26730e23ab4242638f6dec10f1cd0a77",
       "ref": "main",
       "skillPath": "plugins/testing-handbook-skills/skills/atheris/SKILL.md",
@@ -49,7 +49,7 @@
       "sourceType": "github"
     },
     "audit-augmentation": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "a68dcf8cb57df065537085ad68f22646aff175d093a8f5ed80a6b1f5d13f86b4",
       "ref": "main",
       "skillPath": "plugins/trailmark/skills/audit-augmentation/SKILL.md",
@@ -57,7 +57,7 @@
       "sourceType": "github"
     },
     "audit-context-building": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "69aff40ecdbfcd0f03f231f9c68c9657512aa911752e68a83d2d912815cf47b6",
       "ref": "main",
       "skillPath": "plugins/audit-context-building/skills/audit-context-building/SKILL.md",
@@ -65,7 +65,7 @@
       "sourceType": "github"
     },
     "audit-prep-assistant": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "3a7dd12f1f6cf9dbb119fe8cc20fc60043b2c200f8046bac7d957f265f7f44ea",
       "ref": "main",
       "skillPath": "plugins/building-secure-contracts/skills/audit-prep-assistant/SKILL.md",
@@ -80,7 +80,7 @@
       "sourceType": "github"
     },
     "burpsuite-project-parser": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "f7b944afd990803e0f339a7bdaae125eb9dda9f3b72af98f1c0a9d96b13bbdcf",
       "ref": "main",
       "skillPath": "plugins/burpsuite-project-parser/skills/burpsuite-project-parser/SKILL.md",
@@ -88,7 +88,7 @@
       "sourceType": "github"
     },
     "c-review": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "3572a40ee406b79aa406e3a971873fca3f13a1dc23f65cc8e94049a574bd95a8",
       "ref": "main",
       "skillPath": "plugins/c-review/skills/c-review/SKILL.md",
@@ -96,7 +96,7 @@
       "sourceType": "github"
     },
     "cairo-vulnerability-scanner": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "b8dc1925743962cae69955a8ab5105fbb69116871ce0b27ca094c2f89da7f04b",
       "ref": "main",
       "skillPath": "plugins/building-secure-contracts/skills/cairo-vulnerability-scanner/SKILL.md",
@@ -104,7 +104,7 @@
       "sourceType": "github"
     },
     "cargo-fuzz": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "aadcb6ae5be75f384a2c119e2d2cbb352d08c54af3a526b88d097ddbe2e613f4",
       "ref": "main",
       "skillPath": "plugins/testing-handbook-skills/skills/cargo-fuzz/SKILL.md",
@@ -112,7 +112,7 @@
       "sourceType": "github"
     },
     "chrome-mcp-troubleshooting": {
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "1f998a2a2854a33e2fd7123b51b87a889fa60ba30836316f295c791d33137362",
       "ref": "main",
       "skillPath": "plugins/chrome-mcp-troubleshooting/skills/chrome-mcp-troubleshooting/SKILL.md",
